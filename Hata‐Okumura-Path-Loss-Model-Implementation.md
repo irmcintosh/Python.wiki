@@ -114,7 +114,3 @@ Here is an example of how to use the script:
 
 ### License
 This code is provided under the MIT License. Feel free to use, modify, and distribute it as needed.
-
----
-
-This wiki provides a comprehensive guide to implementing the Hata-Okumura model for path loss estimation using ArcPy. Make sure to adjust the parameters according to your specific needs and environment settings.
